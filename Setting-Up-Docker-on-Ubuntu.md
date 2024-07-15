@@ -1,5 +1,3 @@
-## Setting Up Docker on Ubuntu
-
 ### Docker Engine
 
 1. Setup Docker's apt repository
