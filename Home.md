@@ -1,4 +1,4 @@
-Welcome to the laravel-app wiki!
+Welcome to the laravel-app Wiki!
 
 ### Setup
 
