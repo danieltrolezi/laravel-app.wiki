@@ -2,7 +2,7 @@ Welcome to the laravel-app Wiki!
 
 ### Setup
 
-Follow the instructions bellow to get you application up and running.
+Follow the instructions bellow to get your application up and running.
 
 #### Requirements
 
