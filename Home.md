@@ -1,6 +1,6 @@
 Welcome to the laravel-app Wiki!
 
-### Setup
+### Getting Started
 
 Follow the instructions bellow to get your application up and running.
 
