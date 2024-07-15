@@ -6,7 +6,7 @@ Follow the instructions bellow to get your application up and running.
 
 #### Requirements
 
-* [Setting Up Docker on Ubuntu](https://github.com/danieltrolezi/laravel-app/wiki/01.-Setting-Up-Docker-on-Ubuntu)
+* Docker: [Setting Up Docker on Ubuntu](https://github.com/danieltrolezi/laravel-app/wiki/01.-Setting-Up-Docker-on-Ubuntu)
 
 #### Setting up the Environment
 
@@ -26,7 +26,12 @@ $ chmod +x ./install.sh
 $ ./install.sh
 ```
 
-## Commands
+4. Access the application
+```
+http://localhost
+```
+
+## Available Commands
 
 Commands must run inside the container.
 
