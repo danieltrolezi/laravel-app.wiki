@@ -1,1 +1,37 @@
 Welcome to the laravel-app wiki!
+
+### Setup
+
+#### Requirements
+
+* [Setting Up Docker on Ubuntu](https://github.com/danieltrolezi/laravel-app/wiki/01.-Setting-Up-Docker-on-Ubuntu)
+
+#### Setting up the Environment
+
+1. Build images
+```
+$ docker compose build
+```
+
+2. Run the containers
+```
+$ docker compose up -d
+```
+
+3. Finishing installation
+```
+$ chmod +x ./install.sh
+$ ./install.sh
+```
+
+### Commands
+
+Commands must run inside the container.
+
+| Command             | Description                     |
+| ------------------- | ------------------------------- |
+| composer phpcs      | Runs PHP_CodeSniffer phpcs      |
+| composer phpcbf     | Runs PHP_CodeSniffer phpcbf     |
+| composer test       | Runs all tests                  |
+| composer test:coverage | Generates test coverage report |
+| composer swagger:generate | Generates OpenAPI documentation |
