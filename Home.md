@@ -2,6 +2,8 @@ Welcome to the laravel-app wiki!
 
 ### Setup
 
+Follow the instructions bellow to get you application up and running.
+
 #### Requirements
 
 * [Setting Up Docker on Ubuntu](https://github.com/danieltrolezi/laravel-app/wiki/01.-Setting-Up-Docker-on-Ubuntu)
@@ -24,7 +26,7 @@ $ chmod +x ./install.sh
 $ ./install.sh
 ```
 
-### Commands
+## Commands
 
 Commands must run inside the container.
 
