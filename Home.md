@@ -33,7 +33,7 @@ http://localhost
 
 ### Available Commands
 
-:sparkle: Commands must run inside the container.
+:sparkle: Commands must run [inside the container](https://github.com/danieltrolezi/laravel-app/wiki/99.-Docker-Cheat-Sheet).
 
 | Command                   | Description                     |
 | ------------------------- | ------------------------------- |
