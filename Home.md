@@ -1,7 +1,6 @@
-Welcome to the laravel-app Wiki!
-
 ### Getting Started
 
+Welcome to the laravel-app Wiki!  
 Follow the instructions bellow to get your application up and running.
 
 #### Requirements
