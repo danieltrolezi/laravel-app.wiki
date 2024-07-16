@@ -43,6 +43,7 @@ http://localhost
 | composer swagger:generate | Generates OpenAPI documentation |
 | composer rector:dry-run   | Rector will show you diff of files that it would change |
 | composer rector:process   | Rector will make the changes |
+| php artisan top           | Application monitoring
 
 ### Included Packages
 
@@ -52,3 +53,4 @@ http://localhost
 | PHPUnit | [phpunit/phpunit](https://github.com/sebastianbergmann/phpunit?tab=readme-ov-file) | The PHP Unit Testing framework
 | Swagger-PHP | [zircote/swagger-php](https://github.com/zircote/swagger-php) | A php swagger annotation and parsing library
 | Rector | [rectorphp/rector](https://github.com/rectorphp/rector) |  Instant Upgrades and Automated Refactoring of any PHP 5.3+ code 
+| Laravel-Top | [leventcz/laravel-top](https://github.com/leventcz/laravel-top) | Real-time monitoring from the command line for Laravel applications
