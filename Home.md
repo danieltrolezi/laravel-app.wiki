@@ -31,7 +31,7 @@ $ ./install.sh
 http://localhost
 ```
 
-## Available Commands
+### Available Commands
 
 :warning: Commands must run inside the container.
 
@@ -45,7 +45,7 @@ http://localhost
 | composer rector:dry-run   | Rector will show you diff of files that it would change |
 | composer rector:process   | Rector will make the changes |
 
-## Included Packages
+### Included Packages
 
 | Name | Repository | Description |
 | -------------------------------| ------------------------------- | ------------------------------- |
