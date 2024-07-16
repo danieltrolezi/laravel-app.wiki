@@ -33,7 +33,7 @@ http://localhost
 
 ### Available Commands
 
-:warning: Commands must run inside the container.
+:sparkle: Commands must run inside the container.
 
 | Command                   | Description                     |
 | ------------------------- | ------------------------------- |
