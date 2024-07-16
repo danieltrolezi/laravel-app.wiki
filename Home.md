@@ -33,7 +33,7 @@ http://localhost
 
 ## Available Commands
 
-Commands must run inside the container.
+:warning: Commands must run inside the container.
 
 | Command                   | Description                     |
 | ------------------------- | ------------------------------- |
@@ -47,8 +47,8 @@ Commands must run inside the container.
 
 ## Included Packages
 
-| Name                                                                                  | Description                     |
-| ------------------------------------------------------------------------------------- | ------------------------------- |
-| [squizlabs/php_codesniffer](https://github.com/PHPCSStandards/PHP_CodeSniffer/)       | Tokenizes PHP files and detects violations of a defined set of coding standards
-| [zircote/swagger-php](https://github.com/zircote/swagger-php) | A php swagger annotation and parsing library
-| [rectorphp/rector](https://github.com/rectorphp/rector) |  Instant Upgrades and Automated Refactoring of any PHP 5.3+ code 
+| Name | Repository | Description |
+| -------------------------------| ------------------------------- | ------------------------------- |
+| PHP_CodeSniffer | [squizlabs/php_codesniffer](https://github.com/PHPCSStandards/PHP_CodeSniffer/) | Tokenizes PHP files and detects violations of a defined set of coding standards
+| Swagger-PHP | [zircote/swagger-php](https://github.com/zircote/swagger-php) | A php swagger annotation and parsing library
+| Rector | [rectorphp/rector](https://github.com/rectorphp/rector) |  Instant Upgrades and Automated Refactoring of any PHP 5.3+ code 
