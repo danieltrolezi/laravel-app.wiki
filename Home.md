@@ -35,10 +35,20 @@ http://localhost
 
 Commands must run inside the container.
 
-| Command             | Description                     |
-| ------------------- | ------------------------------- |
-| composer phpcs      | Runs PHP_CodeSniffer phpcs      |
-| composer phpcbf     | Runs PHP_CodeSniffer phpcbf     |
-| composer test       | Runs all tests                  |
-| composer test:coverage | Generates test coverage report |
+| Command                   | Description                     |
+| ------------------------- | ------------------------------- |
+| composer phpcs            | Runs PHP_CodeSniffer phpcs to enforce PSR-12 |
+| composer phpcbf           | Runs PHP_CodeSniffer phpcbf to fix code style errors |
+| composer test             | Runs all tests |
+| composer test:coverage    | Generates test coverage report |
 | composer swagger:generate | Generates OpenAPI documentation |
+| composer rector:dry-run   | Rector will show you diff of files that it would change |
+| composer rector:process   | Rector will make the changes |
+
+## Included Packages
+
+| Name                                                                                  | Description                     |
+| ------------------------------------------------------------------------------------- | ------------------------------- |
+| [squizlabs/php_codesniffer](https://github.com/PHPCSStandards/PHP_CodeSniffer/)       | Tokenizes PHP files and detects violations of a defined set of coding standards
+| [zircote/swagger-php](https://github.com/zircote/swagger-php) | A php swagger annotation and parsing library
+| [rectorphp/rector](https://github.com/rectorphp/rector) |  Instant Upgrades and Automated Refactoring of any PHP 5.3+ code 
