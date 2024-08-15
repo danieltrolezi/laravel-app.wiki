@@ -49,8 +49,8 @@ http://localhost
 
 | Name | Repository | Description |
 | -------------------------------| ------------------------------- | ------------------------------- |
-| PHP_CodeSniffer | [squizlabs/php_codesniffer](https://github.com/PHPCSStandards/PHP_CodeSniffer/) | Tokenizes PHP files and detects violations of a defined set of coding standards
+| PHP CodeSniffer | [squizlabs/php_codesniffer](https://github.com/PHPCSStandards/PHP_CodeSniffer/) | Tokenizes PHP files and detects violations of a defined set of coding standards
 | PHPUnit | [phpunit/phpunit](https://github.com/sebastianbergmann/phpunit?tab=readme-ov-file) | The PHP Unit Testing framework
-| Swagger-PHP | [zircote/swagger-php](https://github.com/zircote/swagger-php) | A php swagger annotation and parsing library
+| Swagger PHP | [zircote/swagger-php](https://github.com/zircote/swagger-php) | A php swagger annotation and parsing library
 | Rector | [rectorphp/rector](https://github.com/rectorphp/rector) |  Instant Upgrades and Automated Refactoring of any PHP 5.3+ code 
-| Laravel-Top | [leventcz/laravel-top](https://github.com/leventcz/laravel-top) | Real-time monitoring from the command line for Laravel applications
+| Laravel Top | [leventcz/laravel-top](https://github.com/leventcz/laravel-top) | Real-time monitoring from the command line for Laravel applications
