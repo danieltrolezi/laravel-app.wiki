@@ -39,7 +39,8 @@ http://localhost
 | composer phpcs            | Runs PHP_CodeSniffer phpcs to enforce PSR-12 |
 | composer phpcbf           | Runs PHP_CodeSniffer phpcbf to fix code style errors |
 | composer test             | Runs all tests |
-| composer test:coverage    | Generates test coverage report |
+| composer test:coverage    | Runs test coverage report |
+| composer test:generate    | Generates test coverage report |
 | composer swagger:generate | Generates OpenAPI documentation |
 | composer rector:dry-run   | Rector will show you diff of files that it would change |
 | composer rector:process   | Rector will make the changes |
